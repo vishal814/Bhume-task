@@ -1,0 +1,12 @@
+﻿__pycache__/
+.venv/
+*.pyc
+*.pyo
+.python-version
+
+# Village data (large files — share separately)
+data/
+
+# Generated outputs kept in predictions/ instead
+Maltavadi/predictions.geojson
+predictions.geojson
